@@ -100,6 +100,55 @@
 
 ## 0727
 
+김민수
+
+- done
+
+  - 
+
+- doing
+
+  - 
+
+- todo
+
+  - 
+
+박지선
+
+- done
+  - 
+- doing
+  - 
+- todo
+  - 
+
+양성원
+
+- done
+  - 메인페이지 틀 개발 완료
+  - pdf 작업 페이지 생성 및 라우팅 완료
+- doing
+  - pdf 작업 페이지 개발
+
+- todo
+  - pdf 작업 페이지 개발
+- share
+  - tailwindcss 적용함
+  - daisyui 적용함
+
+신현규
+
+- done
+  - 기존 readme 삭제
+  - 새로운 readme 업로드 후 커밋
+  - ui/ux 수정 후 레이아웃 완성
+  - 피그마 링크 업로드
+- doing
+  - ui/ux 디자인
+- todo
+  - readme 템플릿에 맞춰서 작성
+
 ## 0728
 
 ## 0729
