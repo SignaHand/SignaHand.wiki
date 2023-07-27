@@ -108,20 +108,20 @@
 
 - doing
 
-  - 
+  - 리엑트 문법 공부 - 틱택토
 
 - todo
 
-  - 
+  - https://react.dev/learn/tutorial-tic-tac-toe
 
 박지선
 
 - done
   - 
 - doing
-  - 
+  - 웹캠을 통한 Hands Landmarks 감지
 - todo
-  - 
+  - RangeError: WebAssembly.instantiate(): Out of memory 해결
 
 양성원
 
@@ -140,10 +140,7 @@
 신현규
 
 - done
-  - 기존 readme 삭제
-  - 새로운 readme 업로드 후 커밋
-  - ui/ux 수정 후 레이아웃 완성
-  - 피그마 링크 업로드
+  - 
 - doing
   - ui/ux 디자인
 - todo
