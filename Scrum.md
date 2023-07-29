@@ -117,7 +117,7 @@
 박지선
 
 - done
-  - 
+  - 웹캠을 통한 Hands Landmarks 감지
 - doing
   - 웹캠을 통한 Hands Landmarks 감지
 - todo
@@ -140,15 +140,75 @@
 신현규
 
 - done
-  - 
+  - ui/ux 디자인
 - doing
   - ui/ux 디자인
 - todo
   - readme 템플릿에 맞춰서 작성
 
-## 0728
-
 ## 0729
+
+김민수
+
+- done
+  - 컴포넌트 내 함수 호출에 관한 내용.. (계속 반복해서 문법 정리 중)
+- doing
+  - 리액트 문법 공부(틱택토)2
+- todo
+  - https://react.dev/learn/tutorial-tic-tac-toe
+- share
+
+박지선
+
+- done
+  - 손 랜드마크 인식&표시
+- doing
+  - 리액트 canvas 사용법 서치랜드마크 좌표 이용해 그리기 구현
+- to do
+  - 랜드마크 좌표 이용해 그리기 구현
+
+신현규
+
+- done
+  - 
+- doing
+  - UI/UX 앱 레이아웃 디자인 수정
+  - UI/UX 앱 페이지 디자인
+- to do
+  - 커밋룰 작성하기
+  - gitflow 전략 구체화하기
+  - 레이블 정리하기
+  - 이슈 템플릿 작성하기
+  - PR 템플릿 작성하기
+  - 브랜치 보호 규칙 작성하기
+
+양성원
+
+- done
+  - pdf 작업 페이지 개발
+- doing
+  - pdf 작업 페이지 개발
+
+- todo
+  - 
+- share
+
+
+
+notice
+
+- dev 브랜치 생성 후 모두가 dev브랜치로 커밋 푸시
+  - dev 브랜치 담당자가 main브랜치로 커밋 푸시
+- Git flow 전략
+  - Labels 
+    - 7/31 결정
+  - Issue template 작성
+    - 7/31 결정
+  - PR template
+    - 7/31 결정
+  - Commit rule
+    - 7/31 결정
+- 7/31까지 git flow 전략 자료조사
 
 ## 0730
 
