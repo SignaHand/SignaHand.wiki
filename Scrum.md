@@ -170,7 +170,6 @@
 신현규
 
 - done
-  - 
 - doing
   - UI/UX 앱 레이아웃 디자인 수정
   - UI/UX 앱 페이지 디자인
@@ -209,8 +208,6 @@ notice
     - 7/31 결정
 - 7/31까지 git flow 전략 자료조사
 
-## 0730
-
 ## 0731
 
 ## 0801
@@ -240,3 +237,36 @@ notice
 ## 0813
 
 ## 0814
+
+## Scrum template
+
+김민수
+
+- done
+
+- doing
+
+- todo
+
+- share
+
+박지선
+
+- done
+- doing
+- todo
+- share
+
+양성원
+
+- done
+- doing
+- todo
+- share
+
+신현규
+
+- done
+- doing
+- todo
+- share
