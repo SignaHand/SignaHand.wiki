@@ -210,6 +210,64 @@ notice
 
 ## 0731
 
+김민수
+
+- done
+
+- doing
+  - https://www.youtube.com/watch?v=-27WScuoKQs&t=734
+
+- todo
+  - 깃헙, 리엑트 정리(마무리)
+
+- share
+
+박지선
+
+- done
+  - 손 동작 그리기 기능검지 손가락 랜드마크만 표시
+
+- doing
+  - 손 이동 기능
+
+- to do
+  - 그리기 모드, 이동 모드 구분
+
+- share
+
+양성원
+
+- done
+- doing
+  - figma 보면서 main page 수정중
+- todo
+  - figma 보면서 main page 마무리
+
+- share
+  - 역할 분배
+
+
+신현규
+
+- done
+  - 피그마 레이아웃 디자인 완성
+
+- Doing
+
+  -  [커밋룰 작성하기](https://www.notion.so/d8ef964dcfe0431d960d86c564238b94?pvs=21)
+
+  - 레이블 정리하기
+
+  - [이슈 템플릿 작성하기](https://www.notion.so/b6f5b9f56830452682abdedc93d2a908?pvs=21)
+
+  - PR 템플릿 작성하기
+
+  - 브랜치 보호 규칙 작성하기
+
+- Todo
+
+  - UI/UX 웹 페이지 디자인
+
 ## 0801
 
 ## 0802
