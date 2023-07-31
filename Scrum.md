@@ -190,7 +190,8 @@
   - pdf 작업 페이지 개발
 
 - todo
-  - 
+  - pdf 작업 페이지 개발
+  
 - share
 
 notice
