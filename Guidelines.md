@@ -91,7 +91,7 @@ Subject
 
 - Type 과 함께 헤더를 구성합니다. 예를들어, 로그인 API 를 추가했다면 다음과 같이 구성할 수 있습니다.
 
-`ex) feat: Add login api`
+- `ex) feat: Add login api`
 
 Body
 
@@ -103,8 +103,8 @@ Footer
 
 References
 
-- [[좋은 커밋 메세지 작성하기위한 규칙들](https://beomseok95.tistory.com/328)](https://beomseok95.tistory.com/328)
-- [[Git Commit Message Style Guide - 개인/팀을 위한 커밋 메시지 스타일 가이드](https://blog.munilive.com/posts/my-git-commit-guide.html)](https://blog.munilive.com/posts/my-git-commit-guide.html)
+- [좋은 커밋 메세지 작성하기위한 규칙들](https://beomseok95.tistory.com/328)
+- [Git Commit Message Style Guide - 개인/팀을 위한 커밋 메시지 스타일 가이드](https://blog.munilive.com/posts/my-git-commit-guide.html)
 
 Example1
 > **fix(devtools): ensure that inspected component label is always in the viewport [#50656](https://github.com/angular/angular/pull/50656)**
