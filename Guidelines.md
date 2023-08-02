@@ -19,14 +19,14 @@ Library
 
 ## Team Rules or Dev Guidelines
 
-Scrum
+### Scrum
 
 - **discord**
 
 - 매일 **11:00PM** 
 - **done, doing, todo, share** 정리해서 올 것
 
-Git
+### Git
 
 - Repository
 
@@ -46,8 +46,7 @@ Git
 
 - Wiki - 문서관리
 
-
-## Commit Rule
+### Commit Rule
 
 Commit message 7가지 규칙
 
@@ -129,3 +128,6 @@ Example2
 > claim to be 4 characters long so only the opening `<!--` is removed.
 
 > PR Close [#50855](https://github.com/angular/angular/pull/50855).
+
+### Issue Template
+

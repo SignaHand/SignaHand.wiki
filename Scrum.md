@@ -270,6 +270,68 @@ notice
 
 ## 0801
 
+김민수
+
+- done
+
+  - [깃허브 브랜치 개념](https://www.youtube.com/watch?v=-27WScuoKQs&t=734)
+
+- doing
+
+  - [리액트 틱택톡](https://react.dev/learn/tutorial-tic-tac-toe)컴포넌트 호출 순서(부모, 자식)상태 변경 후 컴포넌트 다시 렌더링…기초 데이터 변경보다 복사본을 사용해 불변성 지키기컴포넌트가 데이터의 변경 여부를 비교할 때의 유용성재사용 가능성깃허브 이슈 확인
+
+- todo
+
+  - [리액트 틱택톡](https://react.dev/learn/tutorial-tic-tac-toe) 끝내기Adding time travelShowing the past movesPicking a keyFinal cleanup
+
+- share
+
+  1. SquareClick={handleClick(0)}
+
+  2. onSquareClick = {() ⇒ handleClick(0)}
+
+  - 2번을 사용하는 이유는 컴포넌트를 다시 렌더링할 시점을 선택할 수 있도록 하기 위해..?
+
+박지선
+
+- done
+- doing
+  - 그리기, 이동 모드 구현
+    - useCallback 의존성 배열에 의한 state 누적 문제 해결
+
+- todo
+  - 그리기, 이동 모드 구현
+
+- share
+
+양성원
+
+- done
+  - issue 역할 재분배 완료
+
+- doing
+  - pdf 불러오기
+
+- todo
+  - pdf 보여주기
+
+- share
+  - issue template 먼저 작성할 것
+
+
+신현규
+
+- done
+  - 커밋룰 작성하기
+  - 레이블 추가하기
+  - 이슈 템플릿 추가하기
+
+- doing
+  - UI/UX 웹 페이지 디자인
+
+- todo
+- share
+
 ## 0802
 
 ## 0803
