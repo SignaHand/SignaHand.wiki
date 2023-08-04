@@ -332,9 +332,56 @@ notice
 - todo
 - share
 
-## 0802
-
 ## 0803
+
+김민수
+
+- done
+  - Adding time travel
+  - Showing the past moves
+  - Picking a key
+  - Implementing time travel
+  - Final cleanup
+
+- doing
+    - [리액트 훅](https://www.youtube.com/watch?v=kyodvzc5GHU)
+    - 깃허브 pull 후 테스트 실행 + 코드 오류 확인
+- todo
+    - 메인 페이지 레이아웃 +
+- share
+
+박지선
+
+- done
+  - mode 변경 기능 구현
+  - 캔버스 및 drawLandmarks 속성 수정
+  - add 버튼 클릭 시 손동작으로 사인을 할 수 있는 캔버스 띄우기
+- doing
+    - 사인 캡처 & 저장
+- todo
+- share
+    - git 브랜치
+
+양성원
+
+- done
+- doing
+  - 파일 입력 컴포넌트 생성중, 아이콘만 넣어주면됨
+
+- todo
+  - pdf파일 보여주기
+
+- share
+  - 파일 입력 이모티콘? 아이콘? 어떻게 할지
+
+
+신현규
+
+- done
+- doing
+  - 앱 디자인
+- todo
+- share
 
 ## 0804
 
