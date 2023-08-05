@@ -385,6 +385,53 @@ notice
 
 ## 0804
 
+김민수
+
+- done
+  - 리액트 BrowserRouter, Routes, Route, Link 개념 → "react-router-dom" 라이브러리
+  - App.tsx / Home.tsx / Work.tsx 코드 분석
+
+- doing
+    - 피그마 1. 웹 페이지 디자인 Work.tsx에 기본 틀 구현
+- todo
+    - 영역 구분 정리
+    - 이미지 사이즈 다루는 법 정리
+- share
+    - div className 의미
+
+박지선
+
+- done
+  - 손 떨림 보완
+  - 검지 랜드마크 항상 표시하도록 수정
+- doing
+    - 손 떨림 추가 보완
+- todo
+- share
+    - 서명란 인식
+
+양성원
+
+- done
+  - 파일 upload 기능 생성 완료, 디자인 적용X
+    - develop branch merge까지 완료
+
+- doing
+  - PDF Viewer 기능 생성 작업 중
+
+- todo
+  - PDF Viewer 기능 생성 작업 중
+
+- share
+
+신현규
+
+- done
+- doing
+  - 앱 디자인
+- todo
+- share
+
 ## 0805
 
 ## 0806
