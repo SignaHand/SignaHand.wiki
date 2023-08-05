@@ -434,6 +434,49 @@ notice
 
 ## 0805
 
+김민수
+
+- done
+  - https://tailwindcss.com/ → 적용시키기div 영역 구분 → (Work.tsx / PDFView.tsx)
+
+- doing
+  - 사인 추가 화면 → 페이지가 아닌 창으로 띄우기
+
+- todo
+  - 다운로드 완료 화면 레이아웃 → End.tsx
+
+- share
+
+박지선
+
+- done
+  - 서명을 한 캔버스를 이미지로 변환 후 렌더링
+- doing
+    - 손 동작으로 서명 이미지 크기 조절
+- to do
+    - 리팩토링
+- share
+
+양성원
+
+- done
+- doing
+  - PDF Viewer 기능 생성 작업 중
+  - 뷰어 기능 뿐만 아니라 편집도 해야하기 때문에 편집까지 고려한 뷰어 기능 설계
+- todo
+  - PDF Viewer 기능 생성 작업 중
+- share
+  - 싸인할 때, 정확도? 이슈
+
+
+신현규
+
+- done
+- doing
+  - 앱 디자인
+- todo
+- share
+
 ## 0806
 
 ## 0807
