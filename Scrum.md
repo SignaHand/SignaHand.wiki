@@ -477,9 +477,53 @@ notice
 - todo
 - share
 
-## 0806
-
 ## 0807
+
+김민수
+
+- done
+  - CSS module 개념
+  - import React from 'react'; 를 꼭 해야하는 이유…
+  - [버튼 누르면 -> 모달 창 생성 -> 컴포넌트] 넣기 순서 중 [**버튼 누르면 -> 모달 창 생성] 완료**
+
+- doing
+- todo
+  - 모달 외부 클릭 → 제거 처리
+  - PDFView.tsx의 사인하기 버튼 → Modal.tsx의 모달 띄우기 버튼 → ModalBasic.tsx의 모달창 생성……………….에서 Modal.tsx의 모달 띄우기 버튼 생략하기
+  - (후순위)다운로드 완료 화면 레이아웃 → End.tsx
+- share
+
+박지선
+
+- done
+  - 리액트 설계 공부컴포넌트 의존성 정리
+
+- doing
+  - 리팩토링
+
+- todo
+- share
+
+양성원
+
+- done
+  - react-pdf는 사용 불가 -> viewer 기능 밖에 안됨
+  - pdfjs-dist로 이것저것 해봤는데 아직도 안됨.....ㅠㅠ
+- doing
+  - pdfjs-dist 사용법 공부
+  - pdf viewer 개발 중
+- todo
+  - pdfViewer 개발 마무리
+- share
+
+신현규
+
+- done
+  - 1차 앱 디자인
+- doing
+  - 앱 프로토타입 제작
+- todo
+- share
 
 ## 0808
 
@@ -502,9 +546,7 @@ notice
 - done
 
 - doing
-
 - todo
-
 - share
 
 박지선
