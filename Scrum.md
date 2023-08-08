@@ -527,6 +527,47 @@ notice
 
 ## 0808
 
+김민수
+
+- done
+  - pdfViewer 보여주기 완료
+
+- doing
+    - pdf 보여주기 직전 로딩 페이지
+- todo
+    - pdf 보여주기 직전 로딩 페이지
+    - pdf 싸인 이미지 붙이기
+- share
+    - 레이아웃 이슈 커밋 언제쯤????
+
+박지선
+
+- done
+- doing
+- todo
+- share
+
+양성원
+
+- done
+  - pdfViewer 보여주기 완료
+- doing
+    - pdf 보여주기 직전 로딩 페이지
+- todo
+    - pdf 보여주기 직전 로딩 페이지
+    - pdf 싸인 이미지 붙이기
+- share
+    - 레이아웃 이슈 커밋 언제쯤????
+
+신현규
+
+- done
+  - 앱 프로토타입 디자인 제작
+- doing
+- todo
+  - 코드 분석
+- share
+
 ## 0809
 
 ## 0810
