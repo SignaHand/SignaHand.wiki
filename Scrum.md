@@ -572,6 +572,46 @@ notice
 
 ## 0810
 
+김민수
+
+- done
+    - 이슈 - 브랜치 커밋 (룰 보기)
+    - 레이아웃 + 사인란(모달창) 이슈-브랜치 올림
+- doing
+    - The requested URL returned error: 403  오류 → [https://velog.io/@arthur/GitHub-에러-해결-The-requested-URL-returned-error-403](https://velog.io/@arthur/GitHub-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0-The-requested-URL-returned-error-403) 해결방법 → remote: Repository not found. 오류 → … 반복
+- todo
+    - 피그마 확인 후 기능 정리
+- share
+    - 스크럼 회의 오타
+
+박지선
+
+- done
+    - 손 동작 코드 리팩터링
+    - 서명 이미지 크기 조절
+    - TypeError: Cannot read properties of null (reading 'video') 에러 처리
+- doing
+    - 서명 이미지 크기 조절
+- todo
+- share
+    - 서명 이미지 리렌더링
+
+양성원
+
+- done
+- doing
+- todo
+- share
+
+신현규
+
+- done
+- doing
+    - 앱 디자인 수정
+- todo
+    - 코드분석
+- share
+
 ## 0811
 
 ## 0812
