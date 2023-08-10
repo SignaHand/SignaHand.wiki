@@ -530,13 +530,15 @@ notice
 김민수
 
 - done
-  - pdfViewer 보여주기 완료
+  - PDFView.tsx의 사인하기 버튼 → Modal.tsx의 모달 띄우기 버튼 → ModalBasic.tsx의 모달창 생성
+  - Modal.tsx 삭제
+  - useRef 개념
+  - 모달 외부 클릭 → 제거 처리
 
 - doing
-    - pdf 보여주기 직전 로딩 페이지
 - todo
-    - pdf 보여주기 직전 로딩 페이지
-    - pdf 싸인 이미지 붙이기
+  - 디자인 확인 후 기능 다시 정리
+  - 다운로드 완료 화면 레이아웃 → End.tsx
 - share
     - 레이아웃 이슈 커밋 언제쯤????
 
