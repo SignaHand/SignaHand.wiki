@@ -534,13 +534,11 @@ notice
   - Modal.tsx 삭제
   - useRef 개념
   - 모달 외부 클릭 → 제거 처리
-
 - doing
 - todo
   - 디자인 확인 후 기능 다시 정리
   - 다운로드 완료 화면 레이아웃 → End.tsx
 - share
-    - 레이아웃 이슈 커밋 언제쯤????
 
 박지선
 
@@ -587,7 +585,6 @@ notice
 김민수
 
 - done
-
 - doing
 - todo
 - share
