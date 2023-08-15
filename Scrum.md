@@ -697,70 +697,6 @@ notice
 
 ## 0815
 
-## 0816
-
-## 0817
-
-## 0818
-
-## 0819
-
-## 0820
-
-## 0821
-
-## 0822
-
-## 0823
-
-## 0824
-
-김민수
-
-- done
-  - 컴포넌트 확인
-- doing
-    - PDF 서명 작업 페이지 레이아웃 작업 중.. (Edit.tsx)
-- todo
-- share
-    - modal style의 SignatureModal.module.css 파일 삭제?
-    - modal의 SignatureModal 사용x?
-    - PreviewDisplay 삭제?
-    - PDF 파일 잘림?
-    - 주석 삭제해도?
-
-박지선
-
-- done
-  - 서명 크기 조절 보완서명 여러 개 추가 가능하도록 수정 (정적)
-
-- doing
-  - 서명 이동 구현
-
-- todo
-  - 개발 문서 작성
-
-- share
-
-양성원
-
-- done
-- doing
-- todo
-- share
-
-신현규
-
-- done
-  - 애플리케이션 디자인
-- doing
-  - 개발 문서 작성
-  - pdf 두 번 렌더링 되는 문제 해결
-- todo
-- share
-
-## 0815
-
 김민수
 
 - done
@@ -794,6 +730,24 @@ notice
   - develop 브랜티 개발 문서 작성
 - todo
 - share
+
+## 0816
+
+## 0817
+
+## 0818
+
+## 0819
+
+## 0820
+
+## 0821
+
+## 0822
+
+## 0823
+
+## 0824
 
 ## Scrum template
 
