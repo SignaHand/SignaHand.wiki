@@ -700,15 +700,23 @@ notice
 김민수
 
 - done
+  - Home.tsx 컴포넌트 완료
 - doing
+    - PDF 서명 작업 페이지 레이아웃 + 기능 작업 (Edit.tsx)
 - todo
 - share
+    - 사인 저장 후 저장한 사인 사진 안 보이는 이슈
+    - 캠 사용 1, 2분 후 런타임 에러
 
 박지선
 
 - done
+  - 서명 캔버스 크기 줄이기
+  - 서명 이미지 배경 제거
 - doing
-- todo
+    - 서명 이미지 이동 구현
+- to do
+    - 서명 이미지 클릭 이벤트
 - share
 
 양성원
@@ -721,13 +729,16 @@ notice
 - todo
   - pdf 뷰어 디자인 작업
 - share
+  - 디렉터리 구조는 괜찮은지?
+  - 코드 파일 맨위 주석된 내용 잘 참고했는지
+
 
 신현규
 
 - done
   - pdf 두번 렌더링 문제 해결
 - doing
-  - develop 브랜티 개발 문서 작성
+  - develop 브랜치 개발 문서 작성
 - todo
 - share
 
