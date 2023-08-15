@@ -612,9 +612,45 @@ notice
 
 ## 0811
 
+중간 점검 및 테스트 작업
+
 ## 0812
 
-## 0813
+김민수
+
+- done
+  - 피그마 확인 후 깃허브 기능 정리
+  - End.tsx 레이아웃
+- doing
+- todo
+    - Work.tsx / Home.tsx / Modal.tsx / ModalBasic.tsx / PDFView.tsx / End.tsx / ModalMasic.module.css → 기능 문서 작성
+- share
+
+박지선
+
+- done
+  - 이미지 크기 조절 시 리렌더링이 오래 걸리는 문제 해결
+- doing
+    - 서명 이미지 크기 조절에 적용
+- todo
+    - 서명 추가, 서명 크기 조절 로직 정리
+- share
+
+양성원
+
+- done
+- doing
+    - 전체 코드 병합 및 트러블 슈팅
+- todo
+    - 로딩 화면 컴포넌트 디자인
+- share
+
+신현규
+
+- done
+- doing
+- todo
+- share
 
 ## 0814
 김민수
@@ -678,6 +714,86 @@ notice
 ## 0823
 
 ## 0824
+
+김민수
+
+- done
+  - 컴포넌트 확인
+- doing
+    - PDF 서명 작업 페이지 레이아웃 작업 중.. (Edit.tsx)
+- todo
+- share
+    - modal style의 SignatureModal.module.css 파일 삭제?
+    - modal의 SignatureModal 사용x?
+    - PreviewDisplay 삭제?
+    - PDF 파일 잘림?
+    - 주석 삭제해도?
+
+박지선
+
+- done
+  - 서명 크기 조절 보완서명 여러 개 추가 가능하도록 수정 (정적)
+
+- doing
+  - 서명 이동 구현
+
+- todo
+  - 개발 문서 작성
+
+- share
+
+양성원
+
+- done
+- doing
+- todo
+- share
+
+신현규
+
+- done
+  - 애플리케이션 디자인
+- doing
+  - 개발 문서 작성
+  - pdf 두 번 렌더링 되는 문제 해결
+- todo
+- share
+
+## 0815
+
+김민수
+
+- done
+- doing
+- todo
+- share
+
+박지선
+
+- done
+- doing
+- todo
+- share
+
+양성원
+
+- done
+  - 트러블 슈팅 및 머지 작업 완료
+  - 로딩화면 페이지 작업 완료
+- doing
+  - pdf 뷰어 디자인 작업
+- todo
+  - pdf 뷰어 디자인 작업
+- share
+
+신현규
+
+- done
+  - pdf 두번 렌더링 문제 해결
+- doing
+  - develop 브랜티 개발 문서 작성
+- todo
+- share
 
 ## Scrum template
 
