@@ -744,6 +744,50 @@ notice
 
 ## 0816
 
+김민수
+
+- done
+  - Home.tsx 컴포넌트 완료
+- doing
+    - SignatureDisplay 작업
+- todo
+- share
+
+박지선
+
+- done
+  - 모달창 닫히게 하기(closeModal 속성 추가)
+  - 서명 이미지 이동 기능(복제, 이동, 고정, 삭제)
+  - 서명 이미지 이동&크기 조절 기능 통합
+- doing
+    - 주석 작성
+- to do
+    - push&merge
+    - 디자인 적용
+- share
+
+양성원
+
+- done
+  - pdfdisplay 문제점 이슈 발견
+  - pdfjs-dist -> 읽기 기능만 됨........
+
+- doing
+  - pdfdisplay 재개발 해야함....
+  - pdf-lib or react-pdf
+
+- todo
+  - pdfdisplay 재개발 해야함....
+
+- share
+
+신현규
+
+- done
+- doing
+- todo
+- share
+
 ## 0817
 
 ## 0818
