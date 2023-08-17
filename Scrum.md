@@ -790,6 +790,49 @@ notice
 
 ## 0817
 
+김민수
+
+- done
+- doing
+    - SignatureDisplay 작업 복구 중..
+    - 로컬호스트 오류 해결 중..
+    - SignatureDisplay 작업
+    - SignatureDisplay 레이아웃 복구..
+- todo
+- share
+
+박지선
+
+- done
+    - SignHand 컴포넌트 초기화 기능 추가
+    - 컴포넌트 설명 주석 작성
+- doing
+    - 모달 save, clear 기능
+- to do
+    - tailwind 적용
+- share
+
+양성원
+
+- done
+  - pdfDisplay 한페이지씩 로딩
+    - 버그 있음, 처음 로딩하고 나서 페이지 안뜸
+    - 다음 페이지 누르면 처음에 1 페이지가  한번 더 뜨고 다음 페이지로 넘어감
+- doing
+  - pdfDisplay 버그 수정
+- todo
+  - pdfDisplay 버그 수정
+- share
+
+신현규
+
+- done
+  -  코드 분석 
+- doing 
+  - 외주 (금요일까지) 
+- todo
+  - pdf preview share
+
 ## 0818
 
 ## 0819
