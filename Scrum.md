@@ -835,6 +835,37 @@ notice
 
 ## 0818
 
+김민수
+
+- done
+    - Home 컴포넌트 커밋
+    - 로컬호스트 오류 해결
+    - SignatureDisplay 작업 복구 90%
+- doing
+    - SignatureDisplay 작업
+    - SignatureDisplay 레이아웃 복구
+- todo
+- share
+
+박지선
+
+- done
+- doing
+    - 사인 모달 버튼 기능&디자인 적용
+- to do
+- share
+
+양성원
+
+- done
+  - cavnas 태그 공부
+- doing
+  - 외주 (금요일까지)
+  - pdfPreview 기능 구현
+- todo
+  - pdfDisplay 버그 수정
+- share
+
 ## 0819
 
 ## 0820
@@ -852,27 +883,43 @@ notice
 김민수
 
 - done
+  - 
 - doing
+  - 
 - todo
+  - 
 - share
+  - 
 
 박지선
 
 - done
+  - 
 - doing
+  - 
 - todo
+  - 
 - share
+  - 
 
 양성원
 
 - done
+  - 
 - doing
+  - 
 - todo
+  - 
 - share
+  - 
 
 신현규
 
 - done
+  - 
 - doing
+  - 
 - todo
+  - 
 - share
+  - 
